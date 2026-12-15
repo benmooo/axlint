@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>AXLint report — mireye.com — 67/100 (C)</title>
-<meta name="description" content="AI-agent readiness report for mireye.com: 67/100. Gaps: Live MCP endpoint responds, MCP discovery file or endpoint documented, OpenAPI description discoverable.">
+<title>AXLint report — mireye.com — 71/100 (B)</title>
+<meta name="description" content="AI-agent readiness report for mireye.com: 71/100. Gaps: Live MCP endpoint responds, MCP discovery file or endpoint documented, OpenAPI description discoverable.">
 <style>
 :root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;--accent:#4f46e5;--ok:#16a34a;--warn:#d97706;--bad:#dc2626}
 *{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
@@ -13,7 +13,7 @@ a{color:var(--accent)}.wrap{max-width:980px;margin:0 auto;padding:28px 20px 80px
 header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
 .brand{font-weight:800;letter-spacing:-.02em;font-size:19px;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}
 .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:center;box-shadow:0 1px 2px rgba(15,23,42,.04)}
-.score{width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;border:10px solid #d97706;background:#fff}
+.score{width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;border:10px solid #16a34a;background:#fff}
 .score b{font-size:42px;line-height:1;letter-spacing:-.03em}.score small{color:var(--muted);font-size:12px;margin-top:4px}
 h1{font-size:24px;margin:0 0 6px;letter-spacing:-.02em}.muted{color:var(--muted)}
 .pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700;background:#eef2ff;color:#3730a3;margin-left:6px}
@@ -39,10 +39,10 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <div class="wrap">
 <header class="top"><a class="brand" href="https://benmooo.github.io/axlint/">AX<span>Lint</span></a><a href="https://benmooo.github.io/axlint/#pricing">Fix my score →</a></header>
 <div class="hero">
-  <div class="score"><b>67</b><small>/ 100 · Grade C</small></div>
+  <div class="score"><b>71</b><small>/ 100 · Grade B</small></div>
   <div>
-    <h1>mireye.com is partially agent-ready<span class="pill">C · 67/100</span></h1>
-    <p class="muted" style="margin:0">Scanned 2026-12-15T04:46:23.754Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
+    <h1>mireye.com is almost agent-ready<span class="pill">B · 71/100</span></h1>
+    <p class="muted" style="margin:0">Scanned 2026-12-15T04:50:06.429Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
   </div>
 </div>
 <div class="cats"><div class="cat"><div class="cat-top"><span>Discoverable</span><b>22/25</b></div>
@@ -54,12 +54,12 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <div class="cat"><div class="cat-top"><span>Structured</span><b>16.4/20</b></div>
       <div class="bar"><i style="width:82%"></i></div>
       <p>Is your product described in machine-readable formats?</p></div>
-<div class="cat"><div class="cat-top"><span>Callable</span><b>7.2/30</b></div>
-      <div class="bar"><i style="width:24%"></i></div>
+<div class="cat"><div class="cat-top"><span>Callable</span><b>11.7/30</b></div>
+      <div class="bar"><i style="width:39%"></i></div>
       <p>Can an agent actually use or call your product?</p></div></div>
 <section>
   <h2>Top gaps to fix</h2>
-  <ol class="gaps"><li><b>Live MCP endpoint responds</b> <span class="pts">−9 pts</span><br><span class="ev">no JSON-RPC MCP endpoint at /mcp or /api/mcp</span><br><span class="fix">Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</span></li><li><b>MCP discovery file or endpoint documented</b> <span class="pts">−5 pts</span><br><span class="ev">MCP mentioned on site but no discovery file / live probe</span><br><span class="fix">Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</span></li><li><b>OpenAPI description discoverable</b> <span class="pts">−2 pts</span><br><span class="ev">OpenAPI referenced in page/llms.txt but common JSON URLs did not return a spec</span><br><span class="fix">Publish an OpenAPI 3.x document (e.g. /openapi.json) and link it from docs and llms.txt.</span></li></ol>
+  <ol class="gaps"><li><b>Live MCP endpoint responds</b> <span class="pts">−5 pts</span><br><span class="ev">MCP endpoint answers HTTP 401 (auth required) at api.mireye.com/mcp</span><br><span class="fix">Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</span></li><li><b>MCP discovery file or endpoint documented</b> <span class="pts">−5 pts</span><br><span class="ev">MCP mentioned on site but no discovery file / live probe</span><br><span class="fix">Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</span></li><li><b>OpenAPI description discoverable</b> <span class="pts">−2 pts</span><br><span class="ev">OpenAPI referenced in page/llms.txt but common JSON URLs did not return a spec</span><br><span class="fix">Publish an OpenAPI 3.x document (e.g. /openapi.json) and link it from docs and llms.txt.</span></li></ol>
 </section>
 <section>
   <h2>All 25 checks</h2>
@@ -84,7 +84,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <tr class="st-pass"><td>✅</td><td><b>llms.txt links to key resources</b><div class="ev">50 Markdown links</div></td><td>structure</td><td class="num">4/4</td><td>—</td></tr>
 <tr class="st-partial"><td>🟡</td><td><b>MCP discovery file or endpoint documented</b><div class="ev">MCP mentioned on site but no discovery file / live probe</div></td><td>actionability</td><td class="num">3.2/8</td><td>Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP OAuth protected-resource metadata</b><div class="ev">/.well-known/oauth-protected-resource HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Expose /.well-known/oauth-protected-resource (RFC 9728) so agents can authenticate to your MCP server.</td></tr>
-<tr class="st-fail"><td>❌</td><td><b>Live MCP endpoint responds</b><div class="ev">no JSON-RPC MCP endpoint at /mcp or /api/mcp</div></td><td>actionability</td><td class="num">0/9</td><td>Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</td></tr>
+<tr class="st-partial"><td>🟡</td><td><b>Live MCP endpoint responds</b><div class="ev">MCP endpoint answers HTTP 401 (auth required) at api.mireye.com/mcp</div></td><td>actionability</td><td class="num">4.5/9</td><td>Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP server card published</b><div class="ev">/.well-known/mcp/server-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Publish /.well-known/mcp/server-card.json describing your server and its tools.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>A2A agent card (/.well-known/agent-card.json)</b><div class="ev">/.well-known/agent-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Add an A2A agent-card.json if your product exposes agent-to-agent workflows.</td></tr>
 <tr class="st-pass"><td>✅</td><td><b>MCP / agent usage is documented</b><div class="ev">MCP/agent usage mentioned in public content</div></td><td>actionability</td><td class="num">2/2</td><td>—</td></tr>
@@ -94,7 +94,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <div class="cta">
   <h2>Want this fixed for you?</h2>
   <p>AXLint ships the fixes: Agent-Readable Fix ($299, 48–72h) — llms.txt, AI crawler policy, markdown negotiation, schema. MCP Launch ($999, 5–7 days) — a live remote MCP server + directory listings.</p>
-  <a href="mailto:benmo0802@gmail.com?subject=AXLint%20report%3A%20mireye.com%20(67%2F100)">Email us about mireye.com</a>
+  <a href="mailto:benmo0802@gmail.com?subject=AXLint%20report%3A%20mireye.com%20(71%2F100)">Email us about mireye.com</a>
   <a class="ghost" href="https://benmooo.github.io/axlint/#pricing">See pricing</a>
 </div>
 <footer>Generated by AXLint — open-source agent-experience scanner (MIT). Report is based on public HTTP probes only. <a href="https://benmooo.github.io/axlint/">axlint home</a></footer>

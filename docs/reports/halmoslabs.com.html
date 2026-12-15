@@ -42,7 +42,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
   <div class="score"><b>54</b><small>/ 100 · Grade C</small></div>
   <div>
     <h1>halmoslabs.com is partially agent-ready<span class="pill">C · 54/100</span></h1>
-    <p class="muted" style="margin:0">Scanned 2026-12-15T04:46:28.239Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
+    <p class="muted" style="margin:0">Scanned 2026-12-15T04:50:09.756Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
   </div>
 </div>
 <div class="cats"><div class="cat"><div class="cat-top"><span>Discoverable</span><b>19/25</b></div>
@@ -59,7 +59,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
       <p>Can an agent actually use or call your product?</p></div></div>
 <section>
   <h2>Top gaps to fix</h2>
-  <ol class="gaps"><li><b>Live MCP endpoint responds</b> <span class="pts">−9 pts</span><br><span class="ev">no JSON-RPC MCP endpoint at /mcp or /api/mcp</span><br><span class="fix">Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</span></li><li><b>MCP discovery file or endpoint documented</b> <span class="pts">−8 pts</span><br><span class="ev">no /.well-known/mcp.json, no MCP endpoint, no MCP mention</span><br><span class="fix">Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</span></li><li><b>OpenAPI description discoverable</b> <span class="pts">−4 pts</span><br><span class="ev">no OpenAPI spec at /openapi.json, /swagger.json or /api/openapi.json</span><br><span class="fix">Publish an OpenAPI 3.x document (e.g. /openapi.json) and link it from docs and llms.txt.</span></li></ol>
+  <ol class="gaps"><li><b>Live MCP endpoint responds</b> <span class="pts">−9 pts</span><br><span class="ev">no JSON-RPC MCP endpoint at /mcp, /api/mcp or mcp.&lt;domain&gt;/mcp</span><br><span class="fix">Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</span></li><li><b>MCP discovery file or endpoint documented</b> <span class="pts">−8 pts</span><br><span class="ev">no /.well-known/mcp.json, no MCP endpoint, no MCP mention</span><br><span class="fix">Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</span></li><li><b>OpenAPI description discoverable</b> <span class="pts">−4 pts</span><br><span class="ev">no OpenAPI spec at /openapi.json, /swagger.json or /api/openapi.json</span><br><span class="fix">Publish an OpenAPI 3.x document (e.g. /openapi.json) and link it from docs and llms.txt.</span></li></ol>
 </section>
 <section>
   <h2>All 25 checks</h2>
@@ -84,7 +84,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <tr class="st-pass"><td>✅</td><td><b>llms.txt links to key resources</b><div class="ev">6 Markdown links</div></td><td>structure</td><td class="num">4/4</td><td>—</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP discovery file or endpoint documented</b><div class="ev">no /.well-known/mcp.json, no MCP endpoint, no MCP mention</div></td><td>actionability</td><td class="num">0/8</td><td>Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP OAuth protected-resource metadata</b><div class="ev">/.well-known/oauth-protected-resource HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Expose /.well-known/oauth-protected-resource (RFC 9728) so agents can authenticate to your MCP server.</td></tr>
-<tr class="st-fail"><td>❌</td><td><b>Live MCP endpoint responds</b><div class="ev">no JSON-RPC MCP endpoint at /mcp or /api/mcp</div></td><td>actionability</td><td class="num">0/9</td><td>Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Live MCP endpoint responds</b><div class="ev">no JSON-RPC MCP endpoint at /mcp, /api/mcp or mcp.&lt;domain&gt;/mcp</div></td><td>actionability</td><td class="num">0/9</td><td>Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP server card published</b><div class="ev">/.well-known/mcp/server-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Publish /.well-known/mcp/server-card.json describing your server and its tools.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>A2A agent card (/.well-known/agent-card.json)</b><div class="ev">/.well-known/agent-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Add an A2A agent-card.json if your product exposes agent-to-agent workflows.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP / agent usage is documented</b><div class="ev">no mention of MCP or agent usage</div></td><td>actionability</td><td class="num">0/2</td><td>Document how AI agents connect to your product (MCP setup, API keys for agents, quickstart prompts).</td></tr>

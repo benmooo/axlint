@@ -236,6 +236,9 @@ export async function scan(input, opts = {}) {
     openapi2: req(origin + '/swagger.json'),
     openapi3: req(origin + '/api/openapi.json'),
     docsSub: req(`https://docs.${domain}/`, { method: 'HEAD' }).catch(() => ({ status: 0 })),
+    mcpSubJson: req(`https://mcp.${domain}/.well-known/mcp.json`).catch(() => ({ status: 0 })),
+    mcpSubCard: req(`https://mcp.${domain}/.well-known/mcp/server-card.json`).catch(() => ({ status: 0 })),
+    mcpSubOauth: req(`https://mcp.${domain}/.well-known/oauth-protected-resource`).catch(() => ({ status: 0 })),
   };
   const r = {};
   for (const [k, v] of Object.entries(p)) r[k] = await v;
@@ -252,8 +255,21 @@ export async function scan(input, opts = {}) {
     params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'axlint', version: '0.1.0' } },
   });
   const mcpHeaders = { 'content-type': 'application/json', accept: 'application/json, text/event-stream' };
-  const mcpPaths = [origin + '/mcp', origin + '/api/mcp'];
-  r.mcpProbe = await Promise.all(mcpPaths.map((u) => req(u, { method: 'POST', headers: mcpHeaders, body: mcpBody, timeout: 10000 })));
+  // Candidates: same-origin /mcp + /api/mcp, common mcp.<domain> subdomain, plus any MCP URL published in HTML/llms.txt/robots.
+  const mcpCandidates = new Set([origin + '/mcp', origin + '/api/mcp', `https://mcp.${domain}/mcp`]);
+  const mcpHay = (r.home.status === 200 ? r.home.text : '') + '\n' + (r.llms.status === 200 ? r.llms.text : '') + '\n' + (r.robots.status === 200 ? r.robots.text : '');
+  for (const m of mcpHay.matchAll(/https?:\/\/[a-z0-9.-]+\/[a-z0-9._\/-]*mcp\b/gi)) {
+    try {
+      const u = new URL(m[0].replace(/[.,;:)\]]+$/, ''));
+      if (/\/mcp\/?$/i.test(u.pathname)) mcpCandidates.add(u.origin + u.pathname.replace(/\/$/, ''));
+    } catch {}
+  }
+  if (r.llms.status === 200) {
+    for (const m of r.llms.text.matchAll(/https?:\/\/[a-z0-9.-]+\/[a-z0-9._\/-]*mcp\b/gi)) {
+      try { const u = new URL(m[0].replace(/[.,;:)\]]+$/, '')); mcpCandidates.add(u.origin + u.pathname.replace(/\/$/, '')); } catch {}
+    }
+  }
+  r.mcpProbe = await Promise.all([...mcpCandidates].slice(0, 5).map((u) => req(u, { method: 'POST', headers: mcpHeaders, body: mcpBody, timeout: 9000 })));
 
   const checks = [];
   const add = (id, earned, status, evidence) => {
@@ -358,27 +374,29 @@ export async function scan(input, opts = {}) {
   else fail('llms_links', 'no valid llms.txt to link resources');
 
   // ---------- ACTIONABILITY ----------
-  const mcpJsonOk = r.mcpJson.status === 200 && /[{[]/.test(r.mcpJson.text.slice(0, 200));
+  const isJson = (x) => x && x.status === 200 && /[{[]/.test((x.text || '').slice(0, 200));
+  const mcpJsonOk = isJson(r.mcpJson) || isJson(r.mcpSubJson);
+  const mcpJsonWhere = isJson(r.mcpJson) ? '/.well-known/mcp.json' : isJson(r.mcpSubJson) ? `mcp.${domain}/.well-known/mcp.json` : '';
   const probeHit = r.mcpProbe.find((x) => x.status === 200 && /jsonrpc|"result"|mcp-session-id/i.test(x.text + JSON.stringify(x.headers)));
   const probeProtected = r.mcpProbe.find((x) => x.status === 401 || x.status === 403);
-  const endpointMention = /\/(api\/)?mcp\b/i.test((llmsValid.valid ? r.llms.text : '') + '\n' + html);
-  if (mcpJsonOk || probeHit) pass('mcp_discovery', mcpJsonOk ? '/.well-known/mcp.json present' : 'live /mcp endpoint found');
+  const endpointMention = /\bMCP\b|\/mcp\b|mcp\./i.test((llmsValid.valid ? r.llms.text : '') + '\n' + html);
+  if (mcpJsonOk || probeHit) pass('mcp_discovery', mcpJsonOk ? `${mcpJsonWhere} present` : `live endpoint found: ${probeHit.url}`);
   else if (endpointMention || probeProtected) partial('mcp_discovery', 0.4, endpointMention ? 'MCP mentioned on site but no discovery file / live probe' : 'MCP endpoint exists but requires auth and is not advertised');
   else fail('mcp_discovery', 'no /.well-known/mcp.json, no MCP endpoint, no MCP mention');
 
-  const oauthOk = r.oauthMeta.status === 200 && /authorization_servers|"resource"/.test(r.oauthMeta.text.slice(0, 1000));
-  if (oauthOk) pass('mcp_oauth_metadata', '/.well-known/oauth-protected-resource present');
+  const oauthSource = [r.oauthMeta, r.mcpSubOauth].find((x) => x && x.status === 200 && /authorization_servers|"resource"/.test((x.text || '').slice(0, 1000)));
+  if (oauthSource) pass('mcp_oauth_metadata', `oauth-protected-resource present (${new URL(oauthSource.url || origin).host})`);
   else fail('mcp_oauth_metadata', `/.well-known/oauth-protected-resource HTTP ${r.oauthMeta.status || 'error'}`);
 
-  if (probeHit) pass('mcp_endpoint', `JSON-RPC initialize answered at ${new URL(probeHit.url).pathname}`);
-  else if (probeProtected) partial('mcp_endpoint', 0.5, `MCP endpoint answers HTTP ${probeProtected.status} (auth required) at ${new URL(probeProtected.url).pathname}`);
-  else fail('mcp_endpoint', 'no JSON-RPC MCP endpoint at /mcp or /api/mcp');
+  if (probeHit) pass('mcp_endpoint', `JSON-RPC initialize answered at ${probeHit.url.replace(/^https?:\/\//, '')}`);
+  else if (probeProtected) partial('mcp_endpoint', 0.5, `MCP endpoint answers HTTP ${probeProtected.status} (auth required) at ${probeProtected.url.replace(/^https?:\/\//, '')}`);
+  else fail('mcp_endpoint', 'no JSON-RPC MCP endpoint at /mcp, /api/mcp or mcp.<domain>/mcp');
 
-  const cardOk = r.mcpCard.status === 200 && /[{[]/.test(r.mcpCard.text.slice(0, 200));
-  if (cardOk) pass('mcp_server_card', '/.well-known/mcp/server-card.json present');
+  const cardSource = [r.mcpCard, r.mcpSubCard].find(isJson);
+  if (cardSource) pass('mcp_server_card', `server-card.json present (${new URL(cardSource.url || origin).host})`);
   else fail('mcp_server_card', `/.well-known/mcp/server-card.json HTTP ${r.mcpCard.status || 'error'}`);
 
-  const a2aOk = r.agentCard.status === 200 && /[{[]/.test(r.agentCard.text.slice(0, 200));
+  const a2aOk = isJson(r.agentCard);
   if (a2aOk) pass('agent_card', '/.well-known/agent-card.json present');
   else fail('agent_card', `/.well-known/agent-card.json HTTP ${r.agentCard.status || 'error'}`);
 
