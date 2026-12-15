@@ -1,0 +1,794 @@
+{
+  "generatedAt": "2026-12-15T04:42:09.428Z",
+  "universe": 1775,
+  "scannedOk": 1615,
+  "yc": 1115,
+  "hn": 500,
+  "avgScore": 36.4,
+  "medianScore": 34,
+  "grades": {
+    "F": 685,
+    "B": 43,
+    "D": 586,
+    "C": 295,
+    "A": 6
+  },
+  "scoreBands": {
+    "0-29 (F)": 685,
+    "30-49 (D)": 586,
+    "50-69 (C)": 295,
+    "70-84 (B)": 43,
+    "85+ (A)": 6
+  },
+  "highlights": {
+    "anyLlmsPct": 46,
+    "anyMcpPct": 4.8,
+    "zeroStandardsPct": 47.7
+  },
+  "categories": [
+    {
+      "id": "discovery",
+      "name": "Discoverable",
+      "max": 25,
+      "avg": 12.9,
+      "pct": 51.6
+    },
+    {
+      "id": "readability",
+      "name": "Readable",
+      "max": 25,
+      "avg": 11.7,
+      "pct": 46.8
+    },
+    {
+      "id": "structure",
+      "name": "Structured",
+      "max": 20,
+      "avg": 9.1,
+      "pct": 45.5
+    },
+    {
+      "id": "actionability",
+      "name": "Callable",
+      "max": 30,
+      "avg": 2.5,
+      "pct": 8.4
+    }
+  ],
+  "checks": [
+    {
+      "id": "llms_txt",
+      "name": "/llms.txt is valid",
+      "cat": "discovery",
+      "weight": 10,
+      "passRate": 46,
+      "passed": 743,
+      "ycRate": 48.1,
+      "hnRate": 41.4
+    },
+    {
+      "id": "llms_full_txt",
+      "name": "/llms-full.txt exists",
+      "cat": "discovery",
+      "weight": 3,
+      "passRate": 15,
+      "passed": 243,
+      "ycRate": 15.9,
+      "hnRate": 13.2
+    },
+    {
+      "id": "robots_txt",
+      "name": "robots.txt exists",
+      "cat": "discovery",
+      "weight": 2,
+      "passRate": 78.3,
+      "passed": 1265,
+      "ycRate": 80.5,
+      "hnRate": 73.4
+    },
+    {
+      "id": "sitemap",
+      "name": "XML sitemap advertised",
+      "cat": "discovery",
+      "weight": 2,
+      "passRate": 78.2,
+      "passed": 1263,
+      "ycRate": 80.9,
+      "hnRate": 72.2
+    },
+    {
+      "id": "robots_ai_allowed",
+      "name": "AI search/answer crawlers allowed",
+      "cat": "discovery",
+      "weight": 5,
+      "passRate": 70.2,
+      "passed": 1134,
+      "ycRate": 72.6,
+      "hnRate": 64.8
+    },
+    {
+      "id": "content_signal",
+      "name": "Content-Signal / AI usage policy declared",
+      "cat": "discovery",
+      "weight": 3,
+      "passRate": 16,
+      "passed": 259,
+      "ycRate": 14.5,
+      "hnRate": 19.4
+    },
+    {
+      "id": "ssr_content",
+      "name": "Homepage has server-rendered text",
+      "cat": "readability",
+      "weight": 8,
+      "passRate": 85.3,
+      "passed": 1378,
+      "ycRate": 85.3,
+      "hnRate": 85.4
+    },
+    {
+      "id": "markdown_negotiation",
+      "name": "Markdown content negotiation (Accept: text/markdown)",
+      "cat": "readability",
+      "weight": 8,
+      "passRate": 15.7,
+      "passed": 253,
+      "ycRate": 19.4,
+      "hnRate": 7.4
+    },
+    {
+      "id": "vary_accept",
+      "name": "Vary: Accept set when negotiating Markdown",
+      "cat": "readability",
+      "weight": 3,
+      "passRate": 14.9,
+      "passed": 241,
+      "ycRate": 18.4,
+      "hnRate": 7.2
+    },
+    {
+      "id": "docs_present",
+      "name": "Docs are reachable (docs.* or /docs)",
+      "cat": "readability",
+      "weight": 2,
+      "passRate": 36.5,
+      "passed": 589,
+      "ycRate": 40.4,
+      "hnRate": 27.6
+    },
+    {
+      "id": "docs_llms_txt",
+      "name": "Docs expose /llms.txt",
+      "cat": "readability",
+      "weight": 2,
+      "passRate": 10.4,
+      "passed": 168,
+      "ycRate": 13.7,
+      "hnRate": 3
+    },
+    {
+      "id": "not_bot_blocked",
+      "name": "Homepage reachable by non-browser clients",
+      "cat": "readability",
+      "weight": 2,
+      "passRate": 100,
+      "passed": 1615,
+      "ycRate": 100,
+      "hnRate": 100
+    },
+    {
+      "id": "json_ld",
+      "name": "JSON-LD structured data (Organization/SoftwareApplication)",
+      "cat": "structure",
+      "weight": 6,
+      "passRate": 58.1,
+      "passed": 939,
+      "ycRate": 62,
+      "hnRate": 49.6
+    },
+    {
+      "id": "title_meta",
+      "name": "Title and meta description",
+      "cat": "structure",
+      "weight": 2,
+      "passRate": 89.6,
+      "passed": 1447,
+      "ycRate": 91.1,
+      "hnRate": 86.2
+    },
+    {
+      "id": "og_tags",
+      "name": "Open Graph tags",
+      "cat": "structure",
+      "weight": 2,
+      "passRate": 87.9,
+      "passed": 1419,
+      "ycRate": 89.8,
+      "hnRate": 83.6
+    },
+    {
+      "id": "api_catalog",
+      "name": "/.well-known/api-catalog or machine-readable API link",
+      "cat": "structure",
+      "weight": 2,
+      "passRate": 4.6,
+      "passed": 74,
+      "ycRate": 4.8,
+      "hnRate": 4
+    },
+    {
+      "id": "openapi",
+      "name": "OpenAPI description discoverable",
+      "cat": "structure",
+      "weight": 4,
+      "passRate": 3.5,
+      "passed": 57,
+      "ycRate": 3.9,
+      "hnRate": 2.6
+    },
+    {
+      "id": "llms_links",
+      "name": "llms.txt links to key resources",
+      "cat": "structure",
+      "weight": 4,
+      "passRate": 41.2,
+      "passed": 666,
+      "ycRate": 43.4,
+      "hnRate": 36.4
+    },
+    {
+      "id": "mcp_discovery",
+      "name": "MCP discovery file or endpoint documented",
+      "cat": "actionability",
+      "weight": 8,
+      "passRate": 4.8,
+      "passed": 77,
+      "ycRate": 4.3,
+      "hnRate": 5.8
+    },
+    {
+      "id": "mcp_oauth_metadata",
+      "name": "MCP OAuth protected-resource metadata",
+      "cat": "actionability",
+      "weight": 3,
+      "passRate": 4.8,
+      "passed": 78,
+      "ycRate": 4.8,
+      "hnRate": 4.8
+    },
+    {
+      "id": "mcp_endpoint",
+      "name": "Live MCP endpoint responds",
+      "cat": "actionability",
+      "weight": 9,
+      "passRate": 2.9,
+      "passed": 47,
+      "ycRate": 2.2,
+      "hnRate": 4.4
+    },
+    {
+      "id": "mcp_server_card",
+      "name": "MCP server card published",
+      "cat": "actionability",
+      "weight": 3,
+      "passRate": 3.6,
+      "passed": 58,
+      "ycRate": 4,
+      "hnRate": 2.6
+    },
+    {
+      "id": "agent_card",
+      "name": "A2A agent card (/.well-known/agent-card.json)",
+      "cat": "actionability",
+      "weight": 3,
+      "passRate": 1.7,
+      "passed": 28,
+      "ycRate": 1.6,
+      "hnRate": 2
+    },
+    {
+      "id": "agent_docs",
+      "name": "MCP / agent usage is documented",
+      "cat": "actionability",
+      "weight": 2,
+      "passRate": 37.6,
+      "passed": 607,
+      "ycRate": 40.9,
+      "hnRate": 30.2
+    },
+    {
+      "id": "x402",
+      "name": "x402 / paid-agent API discovery",
+      "cat": "actionability",
+      "weight": 2,
+      "passRate": 1.1,
+      "passed": 18,
+      "ycRate": 1.1,
+      "hnRate": 1.2
+    }
+  ],
+  "top": [
+    {
+      "domain": "thebillow.ai",
+      "name": "Billow AI Labs",
+      "score": 96,
+      "grade": "A",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "mainstreetwealth.ai",
+      "name": "AI Data Brokerage",
+      "score": 93,
+      "grade": "A",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "onkeiki.com",
+      "name": "Keiki",
+      "score": 92,
+      "grade": "A",
+      "batch": "X25",
+      "source": "yc"
+    },
+    {
+      "domain": "shipsite.sh",
+      "name": "ShipSite",
+      "score": 87,
+      "grade": "A",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "moss.dev",
+      "name": "Moss",
+      "score": 86,
+      "grade": "A",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "orgo.ai",
+      "name": "Orgo",
+      "score": 86,
+      "grade": "A",
+      "batch": "F26",
+      "source": "yc"
+    },
+    {
+      "domain": "karumi.ai",
+      "name": "Karumi",
+      "score": 84,
+      "grade": "B",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "graphify.com",
+      "name": "Graphify Labs",
+      "score": 84,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "speko.com",
+      "name": "Speko",
+      "score": 84,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "pwfauth.com",
+      "name": "PWF Auth",
+      "score": 84,
+      "grade": "B",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "ekholabs.com",
+      "name": "Ekho Labs",
+      "score": 83,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "context.dev",
+      "name": "Context.dev",
+      "score": 83,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "git.cafe",
+      "name": "GitCafe",
+      "score": 83,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "paywithlocus.com",
+      "name": "Locus",
+      "score": 82,
+      "grade": "B",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "agentmail.to",
+      "name": "AgentMail",
+      "score": 81,
+      "grade": "B",
+      "batch": "S25",
+      "source": "yc"
+    },
+    {
+      "domain": "unplugstays.com",
+      "name": "I scored 12k stays near national parks for dark skies and qu",
+      "score": 81,
+      "grade": "B",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "assistant-ui.com",
+      "name": "assistant-ui",
+      "score": 80,
+      "grade": "B",
+      "batch": "W25",
+      "source": "yc"
+    },
+    {
+      "domain": "21st.dev",
+      "name": "21st",
+      "score": 80,
+      "grade": "B",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "agentrelay.com",
+      "name": "Agent Relay",
+      "score": 79,
+      "grade": "B",
+      "batch": "F26",
+      "source": "yc"
+    },
+    {
+      "domain": "ample.computer",
+      "name": "Ample Computer",
+      "score": 79,
+      "grade": "B",
+      "batch": "F26",
+      "source": "yc"
+    },
+    {
+      "domain": "sitefire.ai",
+      "name": "Sitefire",
+      "score": 78,
+      "grade": "B",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "tsenta.com",
+      "name": "Tsenta",
+      "score": 78,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "internetaesthetics.com",
+      "name": "A collection of niche art styles for design agents",
+      "score": 78,
+      "grade": "B",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "cardboard.ai",
+      "name": "Cardboard",
+      "score": 77,
+      "grade": "B",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "trydock.ai",
+      "name": "Dock",
+      "score": 77,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "agnost.ai",
+      "name": "Agnost AI",
+      "score": 77,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "relic-app.com",
+      "name": "Relic",
+      "score": 77,
+      "grade": "B",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "artil.ai",
+      "name": "Artil",
+      "score": 76,
+      "grade": "B",
+      "batch": "W25",
+      "source": "yc"
+    },
+    {
+      "domain": "caretta.so",
+      "name": "Caretta",
+      "score": 76,
+      "grade": "B",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "rex.inc",
+      "name": "Rex",
+      "score": 76,
+      "grade": "B",
+      "batch": "S26",
+      "source": "yc"
+    }
+  ],
+  "bottom": [
+    {
+      "domain": "operand.com",
+      "name": "Operand",
+      "score": 9,
+      "grade": "F",
+      "batch": "W25",
+      "source": "yc"
+    },
+    {
+      "domain": "inversionsemi.com",
+      "name": "Inversion Semiconductor",
+      "score": 9,
+      "grade": "F",
+      "batch": "W25",
+      "source": "yc"
+    },
+    {
+      "domain": "vocalityhealth.com",
+      "name": "Vocality Health",
+      "score": 9,
+      "grade": "F",
+      "batch": "W25",
+      "source": "yc"
+    },
+    {
+      "domain": "reviserobotics.com",
+      "name": "Revise Robotics",
+      "score": 9,
+      "grade": "F",
+      "batch": "W25",
+      "source": "yc"
+    },
+    {
+      "domain": "fleetline.ai",
+      "name": "Fleetline",
+      "score": 9,
+      "grade": "F",
+      "batch": "S25",
+      "source": "yc"
+    },
+    {
+      "domain": "pleom.com",
+      "name": "Pleom",
+      "score": 9,
+      "grade": "F",
+      "batch": "S25",
+      "source": "yc"
+    },
+    {
+      "domain": "vernerobotics.com",
+      "name": "Verne Robotics",
+      "score": 9,
+      "grade": "F",
+      "batch": "S25",
+      "source": "yc"
+    },
+    {
+      "domain": "denki.ai",
+      "name": "Denki",
+      "score": 9,
+      "grade": "F",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "philon.ai",
+      "name": "Philon",
+      "score": 9,
+      "grade": "F",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "usemixy.com",
+      "name": "Mixy",
+      "score": 9,
+      "grade": "F",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "piggyrobotics.com",
+      "name": "Piggy Robotics",
+      "score": 9,
+      "grade": "F",
+      "batch": "F25",
+      "source": "yc"
+    },
+    {
+      "domain": "humanarchive.ai",
+      "name": "Human Archive",
+      "score": 9,
+      "grade": "F",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "verdexai.com",
+      "name": "Verdex",
+      "score": 9,
+      "grade": "F",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "subvysion.com",
+      "name": "SubVysion",
+      "score": 9,
+      "grade": "F",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "axelrodlabs.com",
+      "name": "Axelrod",
+      "score": 9,
+      "grade": "F",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "rasyn.ai",
+      "name": "Rasyn",
+      "score": 9,
+      "grade": "F",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "bizmark.ai",
+      "name": "Bizmark",
+      "score": 9,
+      "grade": "F",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "foreshadow-industries.ai",
+      "name": "Foreshadow Industries",
+      "score": 9,
+      "grade": "F",
+      "batch": "F26",
+      "source": "yc"
+    },
+    {
+      "domain": "biomes.co",
+      "name": "Biomes",
+      "score": 9,
+      "grade": "F",
+      "batch": "F26",
+      "source": "yc"
+    },
+    {
+      "domain": "godela.ai",
+      "name": "Godela",
+      "score": 9,
+      "grade": "F",
+      "batch": "X25",
+      "source": "yc"
+    },
+    {
+      "domain": "blinkipedia.pankajtanwar.in",
+      "name": "Wikipedia but page changes everytime you blink",
+      "score": 9,
+      "grade": "F",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "hzn.jero.zone",
+      "name": "I made Horizontal News, a column",
+      "score": 9,
+      "grade": "F",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "tps.neuralrad.com",
+      "name": "Radiotherapy Delivery Demo",
+      "score": 9,
+      "grade": "F",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "fossil.chungy.name",
+      "name": "Umsfuse: FUSE driver and tools for UMSDOS",
+      "score": 9,
+      "grade": "F",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "termsheetplease.com",
+      "name": "I recreated Papers Please but you're deciding which YC start",
+      "score": 9,
+      "grade": "F",
+      "batch": "HN",
+      "source": "showhn"
+    },
+    {
+      "domain": "idler.ai",
+      "name": "idler",
+      "score": 10,
+      "grade": "F",
+      "batch": "S25",
+      "source": "yc"
+    },
+    {
+      "domain": "fenrock.ai",
+      "name": "Fenrock AI",
+      "score": 10,
+      "grade": "F",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "terminaluse.com",
+      "name": "Terminal Use",
+      "score": 10,
+      "grade": "F",
+      "batch": "W26",
+      "source": "yc"
+    },
+    {
+      "domain": "enact.company",
+      "name": "Enact",
+      "score": 10,
+      "grade": "F",
+      "batch": "S26",
+      "source": "yc"
+    },
+    {
+      "domain": "rtsonline.io",
+      "name": "I built a multiplayer RTS game using GPT",
+      "score": 10,
+      "grade": "F",
+      "batch": "HN",
+      "source": "showhn"
+    }
+  ]
+}

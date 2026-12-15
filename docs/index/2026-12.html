@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Agent-Readiness Index — AXLint</title>
+<meta name="description" content="We scanned 1615 YC and Show HN SaaS websites for AI-agent readiness: llms.txt, markdown negotiation, structured data and MCP. Average score 36.4/100.">
+<link rel="canonical" href="https://benmooo.github.io/axlint/index/2026-12.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;--accent:#4f46e5;--ok:#16a34a;--warn:#d97706;--bad:#dc2626}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:26px 20px 80px}
+header.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.brand{font-weight:800;font-size:19px;color:var(--ink)}.brand span{color:var(--accent)}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:40px;letter-spacing:-.035em;line-height:1.1;margin:8px 0 12px}
+.lead{font-size:18px;color:#334155;max-width:780px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:26px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.stat b{display:block;font-size:28px;letter-spacing:-.03em;line-height:1.1}.stat span{font-size:12.5px;color:var(--muted);display:block;margin-top:3px}
+section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:16px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0 0 12px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{border:1px solid var(--line);border-radius:12px;padding:14px}.cat-top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
+.bar{height:8px;border-radius:99px;background:#e2e8f0;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.cat p{font-size:12px;color:var(--muted);margin:8px 0 0;line-height:1.4}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:8px 7px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}td.num,th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.meter{height:8px;border-radius:99px;background:#e2e8f0;overflow:hidden;min-width:80px}.meter i{display:block;height:100%;background:linear-gradient(90deg,#4f46e5,#7c3aed)}
+.band{display:grid;grid-template-columns:110px 1fr 40px 44px;gap:10px;align-items:center;font-size:13.5px;margin-bottom:8px}.band b{text-align:right}.band small{color:var(--muted);text-align:right}
+.note{background:#eef2ff;border:1px solid #c7d2fe;border-radius:14px;padding:16px 20px;font-size:14px;color:#312e81;margin-top:16px}
+.cta{margin-top:18px;background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;border-radius:16px;padding:26px}
+.cta h2{margin:0 0 6px}.cta p{margin:0 0 14px;opacity:.93}.cta a{display:inline-block;background:#fff;color:#3730a3;font-weight:700;padding:10px 16px;border-radius:10px;margin-right:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{margin-top:22px;color:var(--muted);font-size:13px}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}.cats{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}h1{font-size:31px}}
+</style></head><body><div class="wrap">
+<header class="top"><a class="brand" href="../">AX<span>Lint</span></a><div><a href="../#pricing">Fix my score →</a></div></header>
+<span class="eyebrow">AXLint Research · December 2026 edition</span>
+<h1>2026 Agent-Readiness Index:<br>how 1615 SaaS companies show up to AI agents</h1>
+<p class="lead">We ran our open-source scanner (AXLint) against 1615 live B2B SaaS websites from Y Combinator batches W25–F26 (1115) and recent Show HN launches (500). Every domain got the same 25 passive HTTP checks across discoverability, readability, structure and agent callability (MCP). Scan date: 15 December 2026.</p>
+<div class="stats">
+<div class="stat"><b>36.4</b><span>average score out of 100</span></div>
+<div class="stat"><b>47.7%</b><span>ship zero of the 6 core agent standards</span></div>
+<div class="stat"><b>46%</b><span>have a valid /llms.txt</span></div>
+<div class="stat"><b>4.8%</b><span>expose an MCP endpoint or discovery file</span></div>
+<div class="stat"><b>43</b><span>sites scored 70+ (grade B)</span></div>
+</div>
+<section><h2>Score by layer</h2><div class="cats"><div class="cat"><div class="cat-top"><span>Discoverable</span><b>12.9/25</b></div><div class="bar"><i style="width:51.6%"></i></div><p>Can an AI assistant find and understand what you are?</p></div>
+<div class="cat"><div class="cat-top"><span>Readable</span><b>11.7/25</b></div><div class="bar"><i style="width:46.8%"></i></div><p>Can an agent read your content without a browser?</p></div>
+<div class="cat"><div class="cat-top"><span>Structured</span><b>9.1/20</b></div><div class="bar"><i style="width:45.5%"></i></div><p>Is your product described in machine-readable formats?</p></div>
+<div class="cat"><div class="cat-top"><span>Callable</span><b>2.5/30</b></div><div class="bar"><i style="width:8.4%"></i></div><p>Can an agent actually use or call your product?</p></div></div>
+<p style="font-size:13px;color:var(--muted);margin:14px 0 0">Average points earned out of each layer's maximum. The pattern is consistent: most companies have the basics of a website, almost none have a surface an agent can <b>call</b>.</p></section>
+<section><h2>Score distribution</h2><div class="band"><span>0-29 (F)</span><div class="bar"><i style="width:100%"></i></div><b>685</b><small>42%</small></div>
+<div class="band"><span>30-49 (D)</span><div class="bar"><i style="width:86%"></i></div><b>586</b><small>36%</small></div>
+<div class="band"><span>50-69 (C)</span><div class="bar"><i style="width:43%"></i></div><b>295</b><small>18%</small></div>
+<div class="band"><span>70-84 (B)</span><div class="bar"><i style="width:6%"></i></div><b>43</b><small>3%</small></div>
+<div class="band"><span>85+ (A)</span><div class="bar"><i style="width:1%"></i></div><b>6</b><small>0%</small></div></section>
+<section><h2>Which agent-readiness checks actually pass?</h2>
+<table><thead><tr><th>Check</th><th>Layer</th><th class="num">Pts</th><th>Pass rate</th><th class="num">All</th><th class="num">YC</th><th class="num">Show HN</th></tr></thead><tbody><tr><td>/llms.txt is valid</td><td>discovery</td><td class="num">10</td><td><div class="meter"><i style="width:46%"></i></div></td><td class="num"><b>46%</b></td><td class="num">48.1%</td><td class="num">41.4%</td></tr>
+<tr><td>Live MCP endpoint responds</td><td>actionability</td><td class="num">9</td><td><div class="meter"><i style="width:2.9%"></i></div></td><td class="num"><b>2.9%</b></td><td class="num">2.2%</td><td class="num">4.4%</td></tr>
+<tr><td>Homepage has server-rendered text</td><td>readability</td><td class="num">8</td><td><div class="meter"><i style="width:85.3%"></i></div></td><td class="num"><b>85.3%</b></td><td class="num">85.3%</td><td class="num">85.4%</td></tr>
+<tr><td>Markdown content negotiation (Accept: text/markdown)</td><td>readability</td><td class="num">8</td><td><div class="meter"><i style="width:15.7%"></i></div></td><td class="num"><b>15.7%</b></td><td class="num">19.4%</td><td class="num">7.4%</td></tr>
+<tr><td>MCP discovery file or endpoint documented</td><td>actionability</td><td class="num">8</td><td><div class="meter"><i style="width:4.8%"></i></div></td><td class="num"><b>4.8%</b></td><td class="num">4.3%</td><td class="num">5.8%</td></tr>
+<tr><td>JSON-LD structured data (Organization/SoftwareApplication)</td><td>structure</td><td class="num">6</td><td><div class="meter"><i style="width:58.1%"></i></div></td><td class="num"><b>58.1%</b></td><td class="num">62%</td><td class="num">49.6%</td></tr>
+<tr><td>AI search/answer crawlers allowed</td><td>discovery</td><td class="num">5</td><td><div class="meter"><i style="width:70.2%"></i></div></td><td class="num"><b>70.2%</b></td><td class="num">72.6%</td><td class="num">64.8%</td></tr>
+<tr><td>OpenAPI description discoverable</td><td>structure</td><td class="num">4</td><td><div class="meter"><i style="width:3.5%"></i></div></td><td class="num"><b>3.5%</b></td><td class="num">3.9%</td><td class="num">2.6%</td></tr>
+<tr><td>llms.txt links to key resources</td><td>structure</td><td class="num">4</td><td><div class="meter"><i style="width:41.2%"></i></div></td><td class="num"><b>41.2%</b></td><td class="num">43.4%</td><td class="num">36.4%</td></tr>
+<tr><td>/llms-full.txt exists</td><td>discovery</td><td class="num">3</td><td><div class="meter"><i style="width:15%"></i></div></td><td class="num"><b>15%</b></td><td class="num">15.9%</td><td class="num">13.2%</td></tr>
+<tr><td>Content-Signal / AI usage policy declared</td><td>discovery</td><td class="num">3</td><td><div class="meter"><i style="width:16%"></i></div></td><td class="num"><b>16%</b></td><td class="num">14.5%</td><td class="num">19.4%</td></tr>
+<tr><td>Vary: Accept set when negotiating Markdown</td><td>readability</td><td class="num">3</td><td><div class="meter"><i style="width:14.9%"></i></div></td><td class="num"><b>14.9%</b></td><td class="num">18.4%</td><td class="num">7.2%</td></tr>
+<tr><td>MCP OAuth protected-resource metadata</td><td>actionability</td><td class="num">3</td><td><div class="meter"><i style="width:4.8%"></i></div></td><td class="num"><b>4.8%</b></td><td class="num">4.8%</td><td class="num">4.8%</td></tr>
+<tr><td>MCP server card published</td><td>actionability</td><td class="num">3</td><td><div class="meter"><i style="width:3.6%"></i></div></td><td class="num"><b>3.6%</b></td><td class="num">4%</td><td class="num">2.6%</td></tr>
+<tr><td>A2A agent card (/.well-known/agent-card.json)</td><td>actionability</td><td class="num">3</td><td><div class="meter"><i style="width:1.7%"></i></div></td><td class="num"><b>1.7%</b></td><td class="num">1.6%</td><td class="num">2%</td></tr>
+<tr><td>robots.txt exists</td><td>discovery</td><td class="num">2</td><td><div class="meter"><i style="width:78.3%"></i></div></td><td class="num"><b>78.3%</b></td><td class="num">80.5%</td><td class="num">73.4%</td></tr>
+<tr><td>XML sitemap advertised</td><td>discovery</td><td class="num">2</td><td><div class="meter"><i style="width:78.2%"></i></div></td><td class="num"><b>78.2%</b></td><td class="num">80.9%</td><td class="num">72.2%</td></tr>
+<tr><td>Docs are reachable (docs.* or /docs)</td><td>readability</td><td class="num">2</td><td><div class="meter"><i style="width:36.5%"></i></div></td><td class="num"><b>36.5%</b></td><td class="num">40.4%</td><td class="num">27.6%</td></tr>
+<tr><td>Docs expose /llms.txt</td><td>readability</td><td class="num">2</td><td><div class="meter"><i style="width:10.4%"></i></div></td><td class="num"><b>10.4%</b></td><td class="num">13.7%</td><td class="num">3%</td></tr>
+<tr><td>Homepage reachable by non-browser clients</td><td>readability</td><td class="num">2</td><td><div class="meter"><i style="width:100%"></i></div></td><td class="num"><b>100%</b></td><td class="num">100%</td><td class="num">100%</td></tr>
+<tr><td>Title and meta description</td><td>structure</td><td class="num">2</td><td><div class="meter"><i style="width:89.6%"></i></div></td><td class="num"><b>89.6%</b></td><td class="num">91.1%</td><td class="num">86.2%</td></tr>
+<tr><td>Open Graph tags</td><td>structure</td><td class="num">2</td><td><div class="meter"><i style="width:87.9%"></i></div></td><td class="num"><b>87.9%</b></td><td class="num">89.8%</td><td class="num">83.6%</td></tr>
+<tr><td>/.well-known/api-catalog or machine-readable API link</td><td>structure</td><td class="num">2</td><td><div class="meter"><i style="width:4.6%"></i></div></td><td class="num"><b>4.6%</b></td><td class="num">4.8%</td><td class="num">4%</td></tr>
+<tr><td>MCP / agent usage is documented</td><td>actionability</td><td class="num">2</td><td><div class="meter"><i style="width:37.6%"></i></div></td><td class="num"><b>37.6%</b></td><td class="num">40.9%</td><td class="num">30.2%</td></tr>
+<tr><td>x402 / paid-agent API discovery</td><td>actionability</td><td class="num">2</td><td><div class="meter"><i style="width:1.1%"></i></div></td><td class="num"><b>1.1%</b></td><td class="num">1.1%</td><td class="num">1.2%</td></tr></tbody></table>
+<p style="font-size:13px;color:var(--muted);margin:12px 0 0">Pass = full credit on that check. Partial credit is not counted as a pass.</p></section>
+<div class="two">
+<section><h2>Leaderboard — top 15</h2><table><thead><tr><th class="num">#</th><th>Domain</th><th>Company</th><th>Batch</th><th class="num">Score</th></tr></thead><tbody><tr><td class="num">1</td><td><a href="../reports/thebillow.ai.html">thebillow.ai</a></td><td>Billow AI Labs</td><td>S26</td><td class="num"><b>96</b></td></tr>
+<tr><td class="num">2</td><td><a href="../reports/mainstreetwealth.ai.html">mainstreetwealth.ai</a></td><td>AI Data Brokerage</td><td>HN</td><td class="num"><b>93</b></td></tr>
+<tr><td class="num">3</td><td><a href="../reports/onkeiki.com.html">onkeiki.com</a></td><td>Keiki</td><td>X25</td><td class="num"><b>92</b></td></tr>
+<tr><td class="num">4</td><td><a href="../reports/shipsite.sh.html">shipsite.sh</a></td><td>ShipSite</td><td>HN</td><td class="num"><b>87</b></td></tr>
+<tr><td class="num">5</td><td><a href="../reports/moss.dev.html">moss.dev</a></td><td>Moss</td><td>F25</td><td class="num"><b>86</b></td></tr>
+<tr><td class="num">6</td><td><a href="../reports/orgo.ai.html">orgo.ai</a></td><td>Orgo</td><td>F26</td><td class="num"><b>86</b></td></tr>
+<tr><td class="num">7</td><td><a href="../reports/karumi.ai.html">karumi.ai</a></td><td>Karumi</td><td>F25</td><td class="num"><b>84</b></td></tr>
+<tr><td class="num">8</td><td><a href="../reports/graphify.com.html">graphify.com</a></td><td>Graphify Labs</td><td>S26</td><td class="num"><b>84</b></td></tr>
+<tr><td class="num">9</td><td><a href="../reports/speko.com.html">speko.com</a></td><td>Speko</td><td>S26</td><td class="num"><b>84</b></td></tr>
+<tr><td class="num">10</td><td><a href="../reports/pwfauth.com.html">pwfauth.com</a></td><td>PWF Auth</td><td>HN</td><td class="num"><b>84</b></td></tr>
+<tr><td class="num">11</td><td><a href="../reports/ekholabs.com.html">ekholabs.com</a></td><td>Ekho Labs</td><td>S26</td><td class="num"><b>83</b></td></tr>
+<tr><td class="num">12</td><td><a href="../reports/context.dev.html">context.dev</a></td><td>Context.dev</td><td>S26</td><td class="num"><b>83</b></td></tr>
+<tr><td class="num">13</td><td><a href="../reports/git.cafe.html">git.cafe</a></td><td>GitCafe</td><td>S26</td><td class="num"><b>83</b></td></tr>
+<tr><td class="num">14</td><td><a href="../reports/paywithlocus.com.html">paywithlocus.com</a></td><td>Locus</td><td>F25</td><td class="num"><b>82</b></td></tr>
+<tr><td class="num">15</td><td><a href="../reports/agentmail.to.html">agentmail.to</a></td><td>AgentMail</td><td>S25</td><td class="num"><b>81</b></td></tbody></table></section>
+<section><h2>What the best do differently</h2><p style="font-size:14px;color:#475569;margin:0">The leaders all publish a valid <code>/llms.txt</code>, server-render their marketing pages, ship JSON-LD, and — the real differentiator — expose a live MCP endpoint with discovery metadata. Almost nobody does all of it: grade A is effectively empty.</p><p style="font-size:14px;color:#475569">Every domain gets a public report page, e.g. <a href="../reports/stripe.com.html">stripe.com (51/100)</a>. Raw aggregate data: <a href="2026-12.json">2026-12.json</a>.</p></section>
+</div>
+<div class="note"><b>Methodology.</b> Passive HTTP probes only (GET/HEAD/POST JSON-RPC initialize), no authentication, no headless browser. Domains come from the public Y Combinator companies API (batches W25, S25, F25, W26, S26, F26, X25) and Hacker News Show HN launches from the last 180 days (Algolia API, points &gt; 3). 160 domains that failed every probe (dead, parked or bot-walled) are excluded. $n = 1615$. Scores: A ≥85, B 70–84, C 50–69, D 30–49, F &lt;30. Run the same checks on your own domain with <code>npx github:benmooo/axlint scan &lt;domain&gt;</code>.</div>
+<div class="cta"><h2>Want your product on the next edition's leaderboard — and in the answer?</h2>
+<p>AXLint fixes what this study measures: Agent-Readable Fix ($299, 48–72h) and MCP Launch ($999, 5–7 days).</p>
+<a href="../#pricing">See pricing</a><a href="mailto:benmo0802@gmail.com?subject=Free%20AXLint%20scan%20request">Get a free scan</a></div>
+<footer>Generated by AXLint · <a href="../">axlint home</a> · <a href="https://github.com/benmooo/axlint">open-source scanner</a> · questions: benmo0802@gmail.com</footer>
+</div></body></html>
