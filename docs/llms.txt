@@ -1,0 +1,23 @@
+# AXLint
+
+> AXLint makes B2B SaaS and API-first products discoverable, readable and callable by AI agents (ChatGPT, Claude, Perplexity, Cursor, Copilot). Free open-source agent-experience scanner plus fixed-price done-for-you implementation sprints.
+
+## Services & pricing
+
+- [Agent-Readable Fix — $299](https://benmooo.github.io/axlint/#pricing): llms.txt, llms-full.txt, AI-crawler policy, markdown negotiation, JSON-LD schema. Delivered in 48–72 hours.
+- [MCP Launch — $999](https://benmooo.github.io/axlint/#pricing): remote MCP server (Streamable HTTP, up to 8 typed read-only tools), docs, /.well-known/mcp.json, Official MCP Registry + 18 directory submissions. 5–7 business days.
+- [Agent Ops — $149/month](https://benmooo.github.io/axlint/#pricing): monthly re-scan, regression alerts, listing upkeep.
+- [Directory Blast add-on — $99](https://benmooo.github.io/axlint/#pricing): submit an existing MCP server to ~18 directories.
+
+## Key pages
+
+- [Home](https://benmooo.github.io/axlint/): what agent-readiness means and what we fix
+- [Sample report: stripe.com](https://benmooo.github.io/axlint/reports/stripe.com.html): live AXLint scan example
+- [2026 Agent-Readiness Index](https://benmooo.github.io/axlint/index/2026-12.html): benchmark of YC and Show HN SaaS
+- [Payments](https://benmooo.github.io/axlint/pay.html): USDC (Solana/Base) and SOL
+- [Open-source scanner](https://github.com/benmooo/axlint): MIT-licensed CLI, `npx github:benmooo/axlint scan <domain>`
+
+## Contact
+
+- Email: benmo0802@gmail.com
+- GitHub: https://github.com/benmooo

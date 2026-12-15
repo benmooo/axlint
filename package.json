@@ -1,0 +1,17 @@
+{
+  "name": "axlint",
+  "version": "0.1.0",
+  "description": "AXLint — lint any website for AI-agent readiness (llms.txt, markdown negotiation, schema, MCP discovery, agent card).",
+  "type": "module",
+  "bin": {
+    "axlint": "bin/axlint.mjs"
+  },
+  "main": "src/scan.mjs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scan": "node bin/axlint.mjs"
+  }
+}

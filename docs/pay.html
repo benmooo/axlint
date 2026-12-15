@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payments — AXLint</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<style>
+.paygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.paycard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center}
+.paycard h3{margin:0 0 2px;font-size:16px}.paycard .sym{font-size:13px;color:var(--muted);margin-bottom:12px}
+.paycard img{width:180px;height:180px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.addr{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;border-radius:8px;padding:9px 10px;word-break:break-all;margin-top:12px;user-select:all}
+.paycard a{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:650}
+.invoice{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:20px}
+.invoice ol{margin:8px 0 0;padding-left:20px;color:#475569;font-size:14.5px;line-height:1.75}
+@media(max-width:820px){.paygrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="./">AX<span>Lint</span></a><div class="navlinks"><a href="index.html#pricing">Pricing</a><a href="mailto:benmo0802@gmail.com">Contact</a></div></div></nav>
+<header class="hero" style="padding:52px 0 20px"><div class="wrap">
+<span class="eyebrow">Payments</span>
+<h1 style="font-size:40px">Pay in USDC or SOL — <em>settled in seconds</em></h1>
+<p class="lead" style="font-size:17px">Send the exact invoice amount to one of the addresses below. Every order gets an invoice ID (e.g. <code>AXL-20261215-01</code>) and an on-chain receipt recorded by AXLint. Email <a href="mailto:benmo0802@gmail.com?subject=Payment%20confirmation">benmo0802@gmail.com</a> with your invoice ID and transaction signature.</p>
+</div></header>
+<section style="padding-top:10px"><div class="wrap">
+<div class="paygrid">
+  <div class="paycard">
+    <h3>USDC on Solana</h3><div class="sym">SPL token · fastest &amp; cheapest for invoices</div>
+    <img src="qr-sol-usdc.svg" alt="Solana USDC payment QR">
+    <div class="addr">69zPWe5WaFspDaAmSKjVy5SL7FbboCuDufEKkJCMPtmc</div>
+    <a href="https://solscan.io/account/69zPWe5WaFspDaAmSKjVy5SL7FbboCuDufEKkJCMPtmc" target="_blank" rel="noopener">View on Solscan ↗</a>
+  </div>
+  <div class="paycard">
+    <h3>SOL on Solana</h3><div class="sym">Native SOL</div>
+    <img src="qr-sol.svg" alt="Solana SOL payment QR">
+    <div class="addr">69zPWe5WaFspDaAmSKjVy5SL7FbboCuDufEKkJCMPtmc</div>
+    <a href="https://solscan.io/account/69zPWe5WaFspDaAmSKjVy5SL7FbboCuDufEKkJCMPtmc" target="_blank" rel="noopener">View on Solscan ↗</a>
+  </div>
+  <div class="paycard">
+    <h3>USDC on Base</h3><div class="sym">ERC-20 · chain ID 8453</div>
+    <img src="qr-base.svg" alt="Base payment address QR">
+    <div class="addr">0xc5f15961607c650bEef91e609000F75343d16861</div>
+    <a href="https://basescan.org/address/0xc5f15961607c650bEef91e609000F75343d16861" target="_blank" rel="noopener">View on BaseScan ↗</a>
+  </div>
+</div>
+<div class="invoice">
+  <b>How an order works</b>
+  <ol>
+    <li>You receive an invoice by email with an invoice ID, the amount (USD) and the scope of work.</li>
+    <li>Send USDC or SOL to the address above. For USDC on Solana use the SPL token address <code>EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v</code>; on Base use <code>0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913</code>.</li>
+    <li>Reply with the transaction signature (or hash). We verify it on-chain and email a receipt.</li>
+    <li>Work starts on scope sign-off: Fix is 100% upfront; MCP Launch is 50% upfront and 50% on handover.</li>
+  </ol>
+</div>
+<p class="small" style="margin-top:16px">Prefer another payment method? Email <a href="mailto:benmo0802@gmail.com?subject=Invoice%20question">benmo0802@gmail.com</a> — we can arrange conventional invoicing on request.</p>
+</div></section>
+<footer><div class="wrap"><div>© 2026 AXLint · <a href="mailto:benmo0802@gmail.com">benmo0802@gmail.com</a></div><div><a href="./">Home</a> · <a href="index.html#pricing">Pricing</a></div></div></footer>
+</body>
+</html>
