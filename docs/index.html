@@ -116,36 +116,37 @@
   <div class="wrap">
     <span class="num">Pricing</span>
     <h2>Fixed price. Days, not agency weeks.</h2>
-    <p class="sub">Agencies quote $1,900–$40,000 for an MCP build and $800–$5,000 for an audit. We package the same core work for early-stage teams.</p>
+    <p class="sub">Agencies quote $1,900–$40,000 for an MCP build and $800–$5,000 for an audit. We package the same core work for early-stage teams — and if you'd rather do it yourself, the <a href="https://github.com/benmooo/axlint">scanner</a>, the <code>llms.txt</code> generator and our templates are free and open source (MIT). No pitch needed.</p>
     <div class="pricing">
       <div class="plan">
-        <h3>AXLint Scan</h3>
-        <div class="price">Free</div>
-        <p class="desc">See exactly how AI agents see your site today.</p>
+        <h3>Quick Fix</h3>
+        <div class="price">$149 <small>/ one-time</small></div>
+        <p class="desc">The essentials, shipped in 48h — for teams who want to DIY the rest.</p>
         <ul>
-          <li>25 checks, 4 layers</li>
-          <li>Shareable report with evidence</li>
-          <li>Prioritized gaps + how to fix each</li>
-          <li>Run it yourself: <code>npx github:benmooo/axlint scan yourdomain.com</code></li>
+          <li><code>llms.txt</code> + <code>llms-full.txt</code></li>
+          <li>AI-crawler <code>robots.txt</code> policy + Content-Signal</li>
+          <li>JSON-LD schema (Organization / SoftwareApplication / FAQ)</li>
+          <li>Before/after scan + exact files to drop in</li>
+          <li><b>Delivered in 48 hours</b></li>
         </ul>
-        <a class="btn ghost" href="mailto:benmo0802@gmail.com?subject=Free%20AXLint%20scan%20request&body=My%20site%3A%20%0AWhat%20we%20sell%3A%20">Request free scan</a>
+        <a class="btn" href="mailto:benmo0802@gmail.com?subject=Quick%20Fix%20(%24149)%20—%20my%20site&body=My%20site%3A%20%0A">Start Quick Fix</a>
       </div>
       <div class="plan">
         <h3>Agent-Readable Fix</h3>
         <div class="price">$299 <small>/ one-time</small></div>
         <p class="desc">Everything an agent needs to read you correctly.</p>
         <ul>
-          <li><code>llms.txt</code> + <code>llms-full.txt</code></li>
-          <li>AI-crawler <code>robots.txt</code> policy + Content-Signal</li>
+          <li>Everything in Quick Fix</li>
           <li>Markdown negotiation snippet for your framework</li>
-          <li>JSON-LD schema (Organization / SoftwareApplication / FAQ)</li>
-          <li>Before/after scan + exact files or a pull request</li>
+          <li><code>Vary: Accept</code> + cache-safety check</li>
+          <li>Docs <code>llms.txt</code> + 1 revision round</li>
+          <li>Files or a pull request against your repo</li>
           <li><b>Delivered in 48–72 hours</b></li>
         </ul>
-        <a class="btn" href="mailto:benmo0802@gmail.com?subject=Agent-Readable%20Fix%20(%24299)%20—%20my%20site&body=My%20site%3A%20%0A">Start the Fix</a>
+        <a class="btn ghost" href="mailto:benmo0802@gmail.com?subject=Agent-Readable%20Fix%20(%24299)%20—%20my%20site&body=My%20site%3A%20%0A">Start the Fix</a>
       </div>
       <div class="plan featured">
-        <span class="badge">Most popular</span>
+        <span class="badge">Best value</span>
         <h3>MCP Launch</h3>
         <div class="price">$999 <small>/ one-time</small></div>
         <p class="desc">A live MCP server agents can actually call — listed where they look.</p>
@@ -174,6 +175,7 @@
         <a class="btn ghost" href="mailto:benmo0802@gmail.com?subject=Agent%20Ops%20(%24149%2Fmo)">Add Agent Ops</a>
       </div>
     </div>
+    <p class="guarantee" style="margin-bottom:12px"><b>Free scan:</b> run <code>npx github:benmooo/axlint scan yourdomain.com</code> or email us for a report — no signup, no pitch. <b>Prefer to DIY?</b> Every fix is documented in your report; our <a href="https://github.com/benmooo/axlint/tree/main/examples">examples</a> and drafts are free to use.</p>
     <div class="addon">
       <span><b>Add-on: Directory Blast — $99.</b> Already have an MCP server? We submit it to the ~18 relevant directories, fix metadata, and track status until listed or rejected.</span>
       <a class="btn sm ghost" href="mailto:benmo0802@gmail.com?subject=Directory%20Blast%20(%2499)">Add Directory Blast</a>
@@ -235,6 +237,7 @@
     <h2>Straight answers</h2>
     <details open><summary>Is llms.txt a Google ranking factor?</summary><p>No. Google says llms.txt has no bearing on search ranking. It is a navigation index for AI assistants and agents, and we treat it that way. The value is the whole surface: crawler policy, markdown negotiation, structured data, machine-readable docs, and a callable MCP server.</p></details>
     <details><summary>Will ChatGPT or Claude cite my product after this?</summary><p>Nobody credible can guarantee a citation. What we can do is remove the technical reasons an assistant misreads, skips or cannot use your product — and prove it with a before/after scan. The buyer-behaviour data (G2, Octane11) says agents that can read and call you get a real advantage in the shortlist.</p></details>
+    <details><summary>Can I just do this myself with Claude Code / Cursor?</summary><p>Yes — and for some teams that is the right call. The scanner, the <code>llms.txt</code> drafts we generate and our example templates are open source (MIT) and free to use; a competent engineer with an AI coding agent can implement the readable layer in an afternoon. We sell the shortcut: a fixed price, a 48–72h turnaround, a before/after scan proving the checks went green, and the heavier MCP server + registry/directory work that most teams do not want to maintain themselves.</p></details>
     <details><summary>Do you guarantee directory listings?</summary><p>No — each registry and directory reviews submissions on its own terms. We prepare the metadata, submit to the ~18 relevant directories, track status and fix rejections. Most listings resolve within days; some communities take weeks.</p></details>
     <details><summary>What access do you need?</summary><p>Agent-Readable Fix: nothing but public pages, or repo/CMS access if you want us to open a PR or apply the changes. MCP Launch: public API docs, a read-only test key for a sandbox account, and a deploy target (Cloudflare Workers, Vercel, or your own infrastructure).</p></details>
     <details><summary>How do I pay?</summary><p>USDC on Solana or Base, or SOL — see the <a href="pay.html">payment page</a>. Every order gets an invoice with an ID. MCP Launch is 50% on scope sign-off, 50% on handover; Fix is paid upfront. Conventional invoicing can be arranged on request.</p></details>
