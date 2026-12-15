@@ -235,13 +235,13 @@ export async function scan(input, opts = {}) {
     openapi1: req(origin + '/openapi.json'),
     openapi2: req(origin + '/swagger.json'),
     openapi3: req(origin + '/api/openapi.json'),
+    docsSub: req(`https://docs.${domain}/`, { method: 'HEAD' }).catch(() => ({ status: 0 })),
   };
   const r = {};
   for (const [k, v] of Object.entries(p)) r[k] = await v;
   log(`${domain}: core probes done`);
 
-  // docs subdomain
-  r.docsSub = await req(`https://docs.${domain}/`, { method: 'HEAD' }).catch(() => ({ status: 0 }));
+  // docs llms.txt (only if docs subdomain responds)
   r.docsLlms = r.docsSub.status === 200 ? await req(`https://docs.${domain}/llms.txt`) : { status: 0 };
 
   // MCP endpoint probe (JSON-RPC initialize, MCP 2025-06-18)

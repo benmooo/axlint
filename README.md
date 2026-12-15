@@ -17,7 +17,7 @@ stripe.com — 51/100 (Grade C: Partially agent-ready)
   ...
 ```
 
-## What it checks (40+ probes, 4 layers)
+## What it checks (25 checks, 4 layers)
 
 | Layer | What it measures |
 |---|---|
