@@ -4,11 +4,11 @@
 
 ## Services & pricing
 
-- [Quick Fix — $149](https://benmooo.github.io/axlint/#pricing): llms.txt, llms-full.txt, AI-crawler robots policy, JSON-LD schema, before/after scan. Delivered in 48 hours.
-- [Agent-Readable Fix — $299](https://benmooo.github.io/axlint/#pricing): everything in Quick Fix plus markdown negotiation, Vary: Accept, docs llms.txt, 1 revision, files or PR. Delivered in 48–72 hours.
-- [MCP Launch — $999](https://benmooo.github.io/axlint/#pricing): remote MCP server (Streamable HTTP, up to 8 typed read-only tools), docs, /.well-known/mcp.json, Official MCP Registry + 18 directory submissions. 5–7 business days.
-- [Agent Ops — $149/month](https://benmooo.github.io/axlint/#pricing): monthly re-scan, regression alerts, listing upkeep.
-- [Directory Blast add-on — $99](https://benmooo.github.io/axlint/#pricing): submit an existing MCP server to ~18 directories.
+- [Quick Fix — $49](https://benmooo.github.io/axlint/#pricing): llms.txt, llms-full.txt, AI-crawler robots policy, JSON-LD schema, before/after scan. Delivered in 48 hours.
+- [Agent-Readable Fix — $149](https://benmooo.github.io/axlint/#pricing): everything in Quick Fix plus markdown negotiation, Vary: Accept, docs llms.txt, 1 revision, files or PR. Delivered in 48–72 hours.
+- [MCP Launch — $499](https://benmooo.github.io/axlint/#pricing): remote MCP server (Streamable HTTP, up to 8 typed read-only tools), docs, /.well-known/mcp.json, Official MCP Registry + 18 directory submissions. 5–7 business days.
+- [Agent Ops — $79/month](https://benmooo.github.io/axlint/#pricing): monthly re-scan, regression alerts, listing upkeep.
+- [Directory Blast add-on — $49](https://benmooo.github.io/axlint/#pricing): submit an existing MCP server to ~18 directories.
 
 ## Key pages
 

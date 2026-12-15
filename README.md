@@ -64,7 +64,7 @@ AXLint is the free diagnostic. If you want the fixes done for you — `llms.txt`
 
 ## Services
 
-Want the fixes done for you? **Agent-Readable Fix** ($299, 48–72h) and **MCP Launch** ($999, 5–7 days) — see [benmooo.github.io/axlint](https://benmooo.github.io/axlint/) and the [2026 Agent-Readiness Index](https://benmooo.github.io/axlint/index/2026-12.html).
+Want the fixes done for you? **Quick Fix** ($49, 48h), **Agent-Readable Fix** ($149, 48–72h) and **MCP Launch** ($499, 5–7 days) — see [benmooo.github.io/axlint](https://benmooo.github.io/axlint/) and the [2026 Agent-Readiness Index](https://benmooo.github.io/axlint/index/2026-12.html).
 
 ## License
 
