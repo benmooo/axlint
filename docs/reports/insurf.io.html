@@ -42,7 +42,7 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
   <div class="score"><b>65</b><small>/ 100 · Grade C</small></div>
   <div>
     <h1>insurf.io is partially agent-ready<span class="pill">C · 65/100</span></h1>
-    <p class="muted" style="margin:0">Scanned 2026-12-15T04:46:23.787Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
+    <p class="muted" style="margin:0">Scanned 2026-12-15T06:02:19.128Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
   </div>
 </div>
 <div class="cats"><div class="cat"><div class="cat-top"><span>Discoverable</span><b>22/25</b></div>
@@ -82,9 +82,9 @@ footer{margin-top:22px;color:var(--muted);font-size:13px}
 <tr class="st-fail"><td>❌</td><td><b>/.well-known/api-catalog or machine-readable API link</b><div class="ev">/.well-known/api-catalog HTTP 404</div></td><td>structure</td><td class="num">0/2</td><td>Publish /.well-known/api-catalog (RFC 9727) pointing to your OpenAPI description.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>OpenAPI description discoverable</b><div class="ev">no OpenAPI spec at /openapi.json, /swagger.json or /api/openapi.json</div></td><td>structure</td><td class="num">0/4</td><td>Publish an OpenAPI 3.x document (e.g. /openapi.json) and link it from docs and llms.txt.</td></tr>
 <tr class="st-pass"><td>✅</td><td><b>llms.txt links to key resources</b><div class="ev">61 Markdown links</div></td><td>structure</td><td class="num">4/4</td><td>—</td></tr>
-<tr class="st-pass"><td>✅</td><td><b>MCP discovery file or endpoint documented</b><div class="ev">live /mcp endpoint found</div></td><td>actionability</td><td class="num">8/8</td><td>—</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>MCP discovery file or endpoint documented</b><div class="ev">live endpoint found: https://www.insurf.io/mcp</div></td><td>actionability</td><td class="num">8/8</td><td>—</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP OAuth protected-resource metadata</b><div class="ev">/.well-known/oauth-protected-resource HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Expose /.well-known/oauth-protected-resource (RFC 9728) so agents can authenticate to your MCP server.</td></tr>
-<tr class="st-pass"><td>✅</td><td><b>Live MCP endpoint responds</b><div class="ev">JSON-RPC initialize answered at /mcp</div></td><td>actionability</td><td class="num">9/9</td><td>—</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>Live MCP endpoint responds</b><div class="ev">JSON-RPC initialize answered at www.insurf.io/mcp</div></td><td>actionability</td><td class="num">9/9</td><td>—</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP server card published</b><div class="ev">/.well-known/mcp/server-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Publish /.well-known/mcp/server-card.json describing your server and its tools.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>A2A agent card (/.well-known/agent-card.json)</b><div class="ev">/.well-known/agent-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Add an A2A agent-card.json if your product exposes agent-to-agent workflows.</td></tr>
 <tr class="st-fail"><td>❌</td><td><b>MCP / agent usage is documented</b><div class="ev">no mention of MCP or agent usage</div></td><td>actionability</td><td class="num">0/2</td><td>Document how AI agents connect to your product (MCP setup, API keys for agents, quickstart prompts).</td></tr>
