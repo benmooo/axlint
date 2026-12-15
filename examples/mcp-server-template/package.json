@@ -1,0 +1,12 @@
+{
+  "name": "axlint-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AXLint MCP Launch template — zero-dependency Streamable-HTTP MCP server with pinned API base URL, API-key auth and rate limiting.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

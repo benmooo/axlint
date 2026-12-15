@@ -57,6 +57,15 @@ Zero runtime dependencies. Node 20+.
 
 AXLint is the free diagnostic. If you want the fixes done for you — `llms.txt`, crawler policy, markdown docs, schema, and a production remote MCP server — see **[AXLint services](https://benmooo.github.io/axlint/)**.
 
+## Examples
+
+- [`examples/mcp-server-template/`](examples/mcp-server-template/) — zero-dependency Streamable-HTTP MCP server template (pinned API base URL, client auth, rate limiting, argument validation, `node test.mjs` smoke tests).
+- [`examples/llms-txt-example.md`](examples/llms-txt-example.md) — a good `/llms.txt` layout to copy.
+
+## Services
+
+Want the fixes done for you? **Agent-Readable Fix** ($299, 48–72h) and **MCP Launch** ($999, 5–7 days) — see [benmooo.github.io/axlint](https://benmooo.github.io/axlint/) and the [2026 Agent-Readiness Index](https://benmooo.github.io/axlint/index/2026-12.html).
+
 ## License
 
 MIT

@@ -1,0 +1,13 @@
+{
+  "name": "Example MCP Server",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "description": "Read-only tools over the Example API.",
+  "transport": { "type": "streamable-http", "endpoint": "https://mcp.example.com/mcp" },
+  "capabilities": { "tools": { "listChanged": false } },
+  "tools": [
+    { "name": "search_items", "description": "Search the catalog by free-text query." },
+    { "name": "get_item", "description": "Fetch the full record for one item by id." },
+    { "name": "get_pricing", "description": "Return the current public pricing, plan limits and overage rules." }
+  ]
+}

@@ -1,0 +1,27 @@
+// Protocol + security smoke tests for the MCP server template.
+import { spawn } from 'node:child_process';
+import assert from 'node:assert';
+const PORT = 18787, KEY = 'test-mcp-key';
+const child = spawn(process.execPath, ['server.mjs'], { env: { ...process.env, PORT: String(PORT), MCP_API_KEY: KEY, API_BASE_URL: 'https://api.example.invalid', API_KEY: 'upstream-secret', RATE_LIMIT_RPM: '50' }, stdio: ['ignore', 'pipe', 'pipe'] });
+await new Promise((resolve, reject) => { child.stdout.on('data', (d) => { if (String(d).includes('listening')) resolve(); }); child.on('exit', (c) => reject(new Error('exit ' + c))); setTimeout(() => reject(new Error('timeout')), 5000); });
+const base = `http://127.0.0.1:${PORT}`;
+const rpc = async (body, auth = true) => { const r = await fetch(base + '/mcp', { method: 'POST', headers: { 'content-type': 'application/json', ...(auth ? { authorization: 'Bearer ' + KEY } : {}) }, body: JSON.stringify(body) }); return { status: r.status, headers: r.headers, json: await r.json().catch(() => null) }; };
+const health = await (await fetch(base + '/health')).json();
+assert.equal(health.ok, true);
+const noauth = await rpc({ jsonrpc: '2.0', id: 1, method: 'tools/list' }, false);
+assert.equal(noauth.status, 401);
+const init = await rpc({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'test', version: '1' } } });
+assert.equal(init.json.result.serverInfo.name, 'axlint-mcp-template');
+const notified = await rpc({ jsonrpc: '2.0', method: 'notifications/initialized' });
+assert.equal(notified.status, 202);
+const list = await rpc({ jsonrpc: '2.0', id: 2, method: 'tools/list' });
+assert.equal(list.json.result.tools.length, 3);
+const badArgs = await rpc({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'search_items', arguments: { query: 'x', limit: 999 } } });
+assert.equal(badArgs.json.result.isError, true);
+assert.match(badArgs.json.result.content[0].text, /must be <= 25/);
+const unknown = await rpc({ jsonrpc: '2.0', id: 4, method: 'tools/call', params: { name: 'rm_rf', arguments: {} } });
+assert.equal(unknown.json.error.code, -32602);
+const badTool = await rpc({ jsonrpc: '2.0', id: 5, method: 'tools/call', params: { name: 'get_item', arguments: { id: '../../etc/passwd' } } });
+assert.equal(badTool.json.result.isError, true);
+console.log('MCP template tests passed:', JSON.stringify({ health, tools: list.json.result.tools.map((t) => t.name), auth401: noauth.status, init: init.json.result.serverInfo }));
+child.kill();

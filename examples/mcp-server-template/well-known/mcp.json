@@ -1,0 +1,10 @@
+{
+  "$schema": "https://axlint.dev/schemas/mcp-discovery-v1.json",
+  "name": "Example MCP Server",
+  "description": "Read-only tools over the Example API: search items, get item details, pricing.",
+  "transport": "streamable-http",
+  "url": "https://mcp.example.com/mcp",
+  "authentication": { "type": "bearer", "protectedResourceMetadata": "https://mcp.example.com/.well-known/oauth-protected-resource" },
+  "documentation": "https://example.com/docs/mcp",
+  "tools": ["search_items", "get_item", "get_pricing"]
+}
