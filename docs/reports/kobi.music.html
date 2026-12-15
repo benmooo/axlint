@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AXLint report — kobi.music — 23/100 (F)</title>
+<meta name="description" content="AI-agent readiness report for kobi.music: 23/100. Gaps: /llms.txt is valid, Live MCP endpoint responds, Markdown content negotiation (Accept: text/markdown).">
+<style>
+:root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;--accent:#4f46e5;--ok:#16a34a;--warn:#d97706;--bad:#dc2626}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}.wrap{max-width:980px;margin:0 auto;padding:28px 20px 80px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:19px;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:center;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.score{width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;border:10px solid #dc2626;background:#fff}
+.score b{font-size:42px;line-height:1;letter-spacing:-.03em}.score small{color:var(--muted);font-size:12px;margin-top:4px}
+h1{font-size:24px;margin:0 0 6px;letter-spacing:-.02em}.muted{color:var(--muted)}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700;background:#eef2ff;color:#3730a3;margin-left:6px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.cat-top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
+.bar{height:7px;border-radius:99px;background:#e2e8f0;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.cat p{font-size:12px;color:var(--muted);margin:8px 0 0;line-height:1.4}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:18px}
+h2{font-size:18px;margin:0 0 12px;letter-spacing:-.01em}
+.gaps{margin:0;padding-left:22px}.gaps li{margin-bottom:14px}.pts{color:var(--bad);font-size:13px;font-weight:700;margin-left:6px}
+.ev{color:var(--muted);font-size:13px}.fix{font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.st-fail td:first-child,tr.st-partial td:first-child{font-size:15px}
+.cta{margin-top:18px;background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;border-radius:16px;padding:26px}
+.cta h2{margin:0 0 6px}.cta p{margin:0 0 14px;opacity:.92}.cta a{display:inline-block;background:#fff;color:#3730a3;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:10px;margin-right:8px;margin-bottom:8px}
+.cta a.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+footer{margin-top:22px;color:var(--muted);font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr}.score{width:120px;height:120px}.score b{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="https://benmooo.github.io/axlint/">AX<span>Lint</span></a><a href="https://benmooo.github.io/axlint/#pricing">Fix my score →</a></header>
+<div class="hero">
+  <div class="score"><b>23</b><small>/ 100 · Grade F</small></div>
+  <div>
+    <h1>kobi.music is invisible to ai agents<span class="pill">F · 23/100</span></h1>
+    <p class="muted" style="margin:0">Scanned 2026-12-15T05:57:49.363Z · 25 checks across discoverability, readability, structure and agent callability (MCP).</p>
+  </div>
+</div>
+<div class="cats"><div class="cat"><div class="cat-top"><span>Discoverable</span><b>9/25</b></div>
+      <div class="bar"><i style="width:36%"></i></div>
+      <p>Can an AI assistant find and understand what you are?</p></div>
+<div class="cat"><div class="cat-top"><span>Readable</span><b>10/25</b></div>
+      <div class="bar"><i style="width:40%"></i></div>
+      <p>Can an agent read your content without a browser?</p></div>
+<div class="cat"><div class="cat-top"><span>Structured</span><b>4/20</b></div>
+      <div class="bar"><i style="width:20%"></i></div>
+      <p>Is your product described in machine-readable formats?</p></div>
+<div class="cat"><div class="cat-top"><span>Callable</span><b>0/30</b></div>
+      <div class="bar"><i style="width:0%"></i></div>
+      <p>Can an agent actually use or call your product?</p></div></div>
+<section>
+  <h2>Top gaps to fix</h2>
+  <ol class="gaps"><li><b>/llms.txt is valid</b> <span class="pts">−10 pts</span><br><span class="ev">missing (HTTP 404)</span><br><span class="fix">Publish a Markdown /llms.txt starting with an H1 that maps your key pages, docs, pricing and API.</span></li><li><b>Live MCP endpoint responds</b> <span class="pts">−9 pts</span><br><span class="ev">no JSON-RPC MCP endpoint at /mcp, /api/mcp or mcp.&lt;domain&gt;/mcp</span><br><span class="fix">Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</span></li><li><b>Markdown content negotiation (Accept: text/markdown)</b> <span class="pts">−8 pts</span><br><span class="ev">returns text/html; charset=utf-8 (not Markdown)</span><br><span class="fix">Support Accept: text/markdown on marketing/docs URLs (middleware, Worker or platform setting) — cuts token payload ~60x.</span></li></ol>
+</section>
+<section>
+  <h2>All 25 checks</h2>
+  <table><thead><tr><th></th><th>Check</th><th>Category</th><th>Points</th><th>How to fix</th></tr></thead><tbody>
+  <tr class="st-fail"><td>❌</td><td><b>/llms.txt is valid</b><div class="ev">missing (HTTP 404)</div></td><td>discovery</td><td class="num">0/10</td><td>Publish a Markdown /llms.txt starting with an H1 that maps your key pages, docs, pricing and API.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>/llms-full.txt exists</b><div class="ev">missing (HTTP 404)</div></td><td>discovery</td><td class="num">0/3</td><td>Add /llms-full.txt with the full text of key docs so agents need fewer fetches.</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>robots.txt exists</b><div class="ev">111 bytes</div></td><td>discovery</td><td class="num">2/2</td><td>—</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>XML sitemap advertised</b><div class="ev">listed in robots.txt</div></td><td>discovery</td><td class="num">2/2</td><td>—</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>AI search/answer crawlers allowed</b><div class="ev">allows 7 key search/answer agents</div></td><td>discovery</td><td class="num">5/5</td><td>—</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Content-Signal / AI usage policy declared</b><div class="ev">no Content-Signal in robots.txt or headers</div></td><td>discovery</td><td class="num">0/3</td><td>Declare an AI usage policy via robots.txt Content-Signal or a response header.</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>Homepage has server-rendered text</b><div class="ev">2192 chars of server-rendered text</div></td><td>readability</td><td class="num">8/8</td><td>—</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Markdown content negotiation (Accept: text/markdown)</b><div class="ev">returns text/html; charset=utf-8 (not Markdown)</div></td><td>readability</td><td class="num">0/8</td><td>Support Accept: text/markdown on marketing/docs URLs (middleware, Worker or platform setting) — cuts token payload ~60x.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Vary: Accept set when negotiating Markdown</b><div class="ev">no markdown negotiation to vary</div></td><td>readability</td><td class="num">0/3</td><td>Send Vary: Accept on negotiated responses to avoid CDN cache poisoning.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Docs are reachable (docs.* or /docs)</b><div class="ev">neither docs.&lt;domain&gt; nor /docs responded 200</div></td><td>readability</td><td class="num">0/2</td><td>Put public documentation on docs.&lt;domain&gt; or /docs.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Docs expose /llms.txt</b><div class="ev">no docs subdomain to check</div></td><td>readability</td><td class="num">0/2</td><td>Add llms.txt on your docs site with links to the most-used guides and API references.</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>Homepage reachable by non-browser clients</b><div class="ev">homepage served to non-browser UA</div></td><td>readability</td><td class="num">2/2</td><td>—</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>JSON-LD structured data (Organization/SoftwareApplication)</b><div class="ev">no JSON-LD found on homepage</div></td><td>structure</td><td class="num">0/6</td><td>Add valid JSON-LD for Organization + SoftwareApplication (name, description, offers, sameAs).</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>Title and meta description</b><div class="ev">title &quot;kobimusic&quot;</div></td><td>structure</td><td class="num">2/2</td><td>—</td></tr>
+<tr class="st-pass"><td>✅</td><td><b>Open Graph tags</b><div class="ev">og:title + og:description present</div></td><td>structure</td><td class="num">2/2</td><td>—</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>/.well-known/api-catalog or machine-readable API link</b><div class="ev">/.well-known/api-catalog HTTP 404</div></td><td>structure</td><td class="num">0/2</td><td>Publish /.well-known/api-catalog (RFC 9727) pointing to your OpenAPI description.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>OpenAPI description discoverable</b><div class="ev">no OpenAPI spec at /openapi.json, /swagger.json or /api/openapi.json</div></td><td>structure</td><td class="num">0/4</td><td>Publish an OpenAPI 3.x document (e.g. /openapi.json) and link it from docs and llms.txt.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>llms.txt links to key resources</b><div class="ev">no valid llms.txt to link resources</div></td><td>structure</td><td class="num">0/4</td><td>Include ≥3 Markdown links in llms.txt (product, pricing, docs, API reference, FAQ).</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>MCP discovery file or endpoint documented</b><div class="ev">no /.well-known/mcp.json, no MCP endpoint, no MCP mention</div></td><td>actionability</td><td class="num">0/8</td><td>Publish /.well-known/mcp.json (or server-card.json) pointing to your MCP server, and document the URL in llms.txt.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>MCP OAuth protected-resource metadata</b><div class="ev">/.well-known/oauth-protected-resource HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Expose /.well-known/oauth-protected-resource (RFC 9728) so agents can authenticate to your MCP server.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>Live MCP endpoint responds</b><div class="ev">no JSON-RPC MCP endpoint at /mcp, /api/mcp or mcp.&lt;domain&gt;/mcp</div></td><td>actionability</td><td class="num">0/9</td><td>Ship a remote MCP server (Streamable HTTP at /mcp) with typed tools, auth and rate limits.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>MCP server card published</b><div class="ev">/.well-known/mcp/server-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Publish /.well-known/mcp/server-card.json describing your server and its tools.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>A2A agent card (/.well-known/agent-card.json)</b><div class="ev">/.well-known/agent-card.json HTTP 404</div></td><td>actionability</td><td class="num">0/3</td><td>Add an A2A agent-card.json if your product exposes agent-to-agent workflows.</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>MCP / agent usage is documented</b><div class="ev">no mention of MCP or agent usage</div></td><td>actionability</td><td class="num">0/2</td><td>Document how AI agents connect to your product (MCP setup, API keys for agents, quickstart prompts).</td></tr>
+<tr class="st-fail"><td>❌</td><td><b>x402 / paid-agent API discovery</b><div class="ev">no x402 discovery</div></td><td>actionability</td><td class="num">0/2</td><td>If you sell API calls to agents, publish /.well-known/x402.json or x402 payment requirements.</td></tr>
+  </tbody></table>
+</section>
+<div class="cta">
+  <h2>Want this fixed for you?</h2>
+  <p>AXLint ships the fixes: Agent-Readable Fix ($299, 48–72h) — llms.txt, AI crawler policy, markdown negotiation, schema. MCP Launch ($999, 5–7 days) — a live remote MCP server + directory listings.</p>
+  <a href="mailto:benmo0802@gmail.com?subject=AXLint%20report%3A%20kobi.music%20(23%2F100)">Email us about kobi.music</a>
+  <a class="ghost" href="https://benmooo.github.io/axlint/#pricing">See pricing</a>
+</div>
+<footer>Generated by AXLint — open-source agent-experience scanner (MIT). Report is based on public HTTP probes only. <a href="https://benmooo.github.io/axlint/">axlint home</a></footer>
+</div>
+</body>
+</html>
